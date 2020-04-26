@@ -4,12 +4,11 @@ description: >-
   Has the chatbot hype peaked? Are they living up to their promises? Why do they
   fail and what do they need to succeed?
 date: '2017-08-02T12:43:42.920Z'
-categories: []
-keywords: []
-slug: /@TokenBrice/chatbot-masquerade-6d42aa73b9f7
+categories: [analysis]
+tags: [chat, design, dark patterns, interview]
 ---
 
-![](img/1__Hy0P0Zbi6HmO8v9IWA4sGQ.png)
+![](/img/2017/chatbot-masquerade/cover.png)
 
 Has the [chatbot](https://hackernoon.com/tagged/chatbot) hype peaked? Despite massive investments from leading messaging platforms such as Messenger ([Facebook](https://hackernoon.com/tagged/facebook)), Telegram, or Slack, **are chatbots living up to their promise?**
 
@@ -52,7 +51,7 @@ Therefore, different methods of tokenization have been developed, each with thei
 
 With a successful tokenization process, the words are properly separated from each other. Naturally, the next step is to categorize the tokens to facilitate their processing. An effortless way to classify the tokens is to **use an already existing categorization of language **— the grammatical nature of the words.
 
-![_The linguistics behind chatbots — _[_iCapps_](http://www.icapps.com/the-linguistics-behind-chatbots/)](img/1__yq4B72COsUTTA8sDvMGMrA.png)
+![_The linguistics behind chatbots — _[_iCapps_](http://www.icapps.com/the-linguistics-behind-chatbots/)](/img/2017/chatbot-masquerade/linguistics.png)
 _The linguistics behind chatbots — _[_iCapps_](http://www.icapps.com/the-linguistics-behind-chatbots/)
 
 First, it’s convenient because the match between a word and its grammatical nature is **easily done using a dictionary**. On top of that, because grammar is the set of rules governing the composition of clauses and phrases in the language, sorting tokens with **the grammatical criteria makes the following steps easier**, especially the next one: the syntactic analysis.
@@ -63,7 +62,7 @@ While the tokenization and the lexical analysis happen at the word level, the sy
 
 Essentially, it takes you back to school: article + adjective(s) + noun = subject group and so on.
 
-![_The linguistics behind chatbots — _[_iCapps_](http://www.icapps.com/the-linguistics-behind-chatbots/)](img/1__W6tYNz1OBXBwcNigDysjVQ.png)
+![_The linguistics behind chatbots — _[_iCapps_](http://www.icapps.com/the-linguistics-behind-chatbots/)](/img/2017/chatbot-masquerade/linguistics-2.png)
 _The linguistics behind chatbots — _[_iCapps_](http://www.icapps.com/the-linguistics-behind-chatbots/)
 
 The **syntactic analysis provides order and structure of each sentence in the text.** Identifying the subjects, for instance, is particularly important for one of the following steps — discourse integration — which looks at the context around each sentence.
@@ -104,7 +103,7 @@ Even though NLP platform and libraries are becoming more accessible and common, 
 
 Even though these bots might be efficient in certain specific contexts, they also **quickly generate frustration because of their lack of linguistic capabilities**. They are quite often at a loss when faced with the way we talk in the real world: abbreviations, ungrammatical phrasing, spelling mistakes… Moreover, because of their tree-based decision logic, **they are not able to respond appropriately to non-anticipated use cases**:
 
-![_A weather bot fooled by the ambiguity between Paris, the capital of France and all the others (20+) Paris in several US-states._](img/1__zpEXat9UP9QtSrRdH1risw.jpeg)
+![_A weather bot fooled by the ambiguity between Paris, the capital of France and all the others (20+) Paris in several US-states._](/img/2017/chatbot-masquerade/weather-bot-bug.jpeg)
 _A weather bot fooled by the ambiguity between Paris, the capital of France and all the others (20+) Paris in several US-states._
 
 #### 2\. Are use cases really that strong?
@@ -115,7 +114,7 @@ This leads to a **multiplication of ill-conceived bots** either missing to fit a
 
 Good chatbots, on the other hand, are those who **solve a problem in a more convenient and straightforward way that websites or apps would have done.** For instance, [Kip is a Slack bot](https://medium.com/@kipsearch/kip-for-slack-edc84908f298) made to simplify the handling of grocery and food collective orders at the office. The **efficient usage of Slack’s built-in functions** allows @Kiptalk to be handy and reactive.
 
-![_Kip Slack bot in action_](img/1__AiT__B6eKQ463L21L1ZRt7g.png)
+![_Kip Slack bot in action_](/img/2017/chatbot-masquerade/kip.png)
 _Kip Slack bot in action_
 
 #### 3\. Lack of transparency: Who/Whom am I talking to?
@@ -138,7 +137,7 @@ You_: “Help yourself.”_
 
 With nothing more than these two words, your friend infers that you do have beers, that they’re probably in their usual place and he can grab one or two if you’re drinking too.
 
-![[_Sure chatbot_](https://facebook.com/surebot/) _is asking for your location at every query._](img/1__psVnVHrypine7qN0AK2J0w.jpeg)
+![[_Sure chatbot_](https://facebook.com/surebot/) _is asking for your location at every query._](/img/2017/chatbot-masquerade/sure-chatbot.jpeg)
 [_Sure chatbot_](https://facebook.com/surebot/) _is asking for your location at every query._
 
 Bots that are not powered by natural language processing technologies can’t hold contextual information for a long time. **They may lose track of what the customer is saying before he asks his question.**
@@ -208,7 +207,7 @@ It’s safe to expect that **we hold the chatbots** — if they are natural 
 
 Despite the advanced tech behind chatbots, the though-process on their design and “personality” is still at a very early stage. Indeed, **the submissive female persona in still very prevalent in bots**. Moreover, bots who can process and answer queries with audio predominantly adopt a female voice for speech generation. Siri, probably the most famous virtual assistant was released at first with a female voice in 2011. The option to give a male voice to Siri only came two years later.
 
-![](img/1__bBuU3lZqhBIN1A7GjWh__tQ.png)
+![](/img/2017/chatbot-masquerade/gender-neutral.png)
 
 Some bot-builders avoid the gender definition issue by crafting gender neutral persona. For instance, Kip, the slackbot discussed earlier use a penguin mascot as its persona.
 
@@ -228,7 +227,7 @@ Peter Wallis and Emma Norling researched **the impact of social intelligence, or
 
 We tend to get personal and emotionally invested with chatbots. Chatbotslife carried out an analysis of 10 billion messages sent to bots and noted that about 10% of bots receive an ‘I love you’ or ‘I hate you’ type of message.
 
-![_What 10 Billion Messages can Teach us About Making Chatbots –_[_Chatbotslife_](https://chatbotslife.com/what-10-billion-messages-can-teach-us-about-making-chatbots-fb796781bb4a)](img/1__dQulGlaqzVSuRRxA1OFAaQ.png)
+![_What 10 Billion Messages can Teach us About Making Chatbots –_[_Chatbotslife_](https://chatbotslife.com/what-10-billion-messages-can-teach-us-about-making-chatbots-fb796781bb4a)](/img/2017/chatbot-masquerade/10b-messages.png)
 _What 10 Billion Messages can Teach us About Making Chatbots –_[_Chatbotslife_](https://chatbotslife.com/what-10-billion-messages-can-teach-us-about-making-chatbots-fb796781bb4a)
 
 A lot is at stake behind the question of chatbots’ self-reference. Humans tend to mystify objects — **we see objects for more than their mere physical existence**: a Coke is not just soda, it’s a lifestyle. Brett Scott discusses this process called fetishization in his article [If You Talk to Bots, You’re Talking to Their Bosses](https://howwegettonext.com/if-you-talk-to-bots-youre-talking-to-their-bosses-cd8e390c242f).
@@ -246,10 +245,6 @@ It can end up being resold and consolidated with other databases fulfilling the 
 Now is the time to **question what are the benefits to be gained from chatbots and who will harness those benefits**. We should remain alert towards the hype and make sure we truly benefit from bots, not the other way around. Once they’ll be part of our everyday life, it’ll already be too late.
 
 This article was first published May the 31st 2017 on [CALLR’s blog](https://www.callr.com/blog/chatbot-masquerade/) and slightly modified for Medium.
-
-![](img/1__4nvwlCnZkfNy1bo70C8m3A.gif)
-
-Let me know if you liked this article and [check out my wiki for more content like this.](https://github.com/Ahirice/BCC/wiki) **Don’t forget to clap it** **to help it spread:** you can keep pressing  👏up to 50 claps.
 
 ### Chatbots’ role and challenges — a quick exchange with [Brett Scott](https://howwegettonext.com/@Suitpossum)
 

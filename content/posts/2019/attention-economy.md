@@ -4,18 +4,17 @@ description: >-
   There’s a principle in economics that lies at the heart of how the economy
   works: scarcity. What happens when marketers abuse it?
 date: '2019-04-18T15:00:20.293Z'
-categories: []
-keywords: []
-slug: /@TokenBrice/the-attention-economy-from-engagement-to-dollars-c5cd0f500e48
+categories: [analysis, attention]
+tags: [advertising model, data harversting]
 ---
 
-![](img/1__ctg46RikbX91VZIzM3__8sA.jpeg)
+![](/img/2019/attention-economy/cover.jpeg)
 
 The attention economy is the idea that we’re switching to or already exploring a new economic paradigm where the individuals’ attention is the limiting factor. Goods and content became more accessible and cheaper to produce, but they are now facing a demand wall: attention is a scarce resource — a person has only so much of it.
 
 **Our mental capabilities are limited and therefore so is the receptiveness of information.** With the multiplication and the diversification of content (books, videos, blog posts, social media, etc.), we observe a paradigm shift. **The limiting factor switched**: we’re running out of captivated eyeballs for all the content that gets produced daily.
 
-![](img/1__T7xQKgzIR8JjcTqwOmwXXQ.jpeg)
+![](/img/2019/attention-economy/60s.jpeg)
 
 Attention became the new scarce limiting factor.
 
@@ -55,7 +54,7 @@ Let’s talk consider content farms for a minute. Content farms are low-efforts 
 
 A few years ago, the strategy was simple: Google was still somehow easy to game. Publications such as Demand Media amassed a large audience with low-value pieces of content optimized for a specific topic. Back then, the actual time spent on the site after a search was not a profoundly impacting factor of a given website ranking.
 
-![Two famous updates to Google's ranking algorithm](img/1__pCUa6GIG__ShEiSzXjBMDJw.jpeg)
+![Two famous updates to Google's ranking algorithm](/img/2019/attention-economy/google-updates.jpeg)
 Two famous updates to Google's ranking algorithm
 
 At the beginning of 2011, Google released an update to its ranking algorithm that impacted content farms: [Panda](https://moz.com/learn/seo/google-panda). Its goal was to reduce the prominence of content farms in the search results. It penalized websites based on different triggers such as thin, low quality and duplicate content, or the overall space occupied by ads.
@@ -84,7 +83,7 @@ This affects all form of content: blog posts of course, but even videos and pict
 
 Content optimized to maximize the attention-grabbing and virality potential are plenty and diverse. So far, we talked about articles, yet as seen in the infographics at the beginning of the article, the volume of video content posted and shared is ever increasing.
 
-![A weird, potentially computer-generated kid video on Youtube](img/1__e8Z5NwlKuKQE5ezx7YuB6Q.jpeg)
+![A weird, potentially computer-generated kid video on Youtube](/img/2019/attention-economy/youtube-kid.jpeg)
 A weird, potentially computer-generated kid video on Youtube
 
 YouTube is currently plagued with [weird kids videos that depict graphical, shocking and stressful content.](https://medium.com/@jamesbridle/something-is-wrong-on-the-internet-c39c471271d2) Because of the suggestions and the autoplay, kids using YouTube can stumble upon one of such starting their visit from a innocent cartoon video.
@@ -96,8 +95,6 @@ Some YouTubers produce disturbing knock-off videos based on characters kids love
 Different forms of incentives are tested to have highly engaged users that frequent check back their feeds**, the biggest one being gamification. It is the import of gaming reward mechanisms on non-game mediums, such as apps**.
 
 [They fall into Dark patterns](https://medium.com/@BBerdah/dark-patterns-submission-by-design-6f61b04e1c92), a design trend we discussed in another article. They are used to nudge users to do or accept things they wouldn’t have if the information were presented to them. By adding points, achievements, unique rewards, power-ups and random reward schedule, apps and websites developers can ease the adoption of their service and increase engagement.
-
-![](img/1__f9UFjcc0y0elLpkF8J8omg.png)
 
 **Since the content we consume gets more and more engaging, we become more demanding**, **and less attentive**. We need stories and compelling content to stay engaged. We crave bite-sized videos and short articles. At the same time, the gamification of apps is becoming a standard. It is now expected, and maybe soon necessary to create apps people understand and use.
 

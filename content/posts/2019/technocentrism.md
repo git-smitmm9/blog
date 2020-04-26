@@ -4,12 +4,11 @@ description: >-
   Blockchains are the future, let’s make sure they live by its standards: the
   people of tomorrow are diverse and inclusive, so why can’t we?
 date: '2019-05-07T11:39:41.016Z'
-categories: []
-keywords: []
-slug: /@TokenBrice/why-is-technocentrism-killing-blockchains-117e3ccb15b7
+categories: [statement]
+tags: [Diversity, Proof of Stake, Lightning Network]
 ---
 
-![Photo by [Agnieszka Kowalczyk](https://unsplash.com/photos/c0VRNWVEjOA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)](img/1__1B7deWnzXYfa3flXFdR8tQ.jpeg)
+![Photo by [Agnieszka Kowalczyk](https://unsplash.com/photos/c0VRNWVEjOA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)](/img/2019/technocentrism/cover.jpeg)
 Photo by [Agnieszka Kowalczyk](https://unsplash.com/photos/c0VRNWVEjOA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)
 
 From its very early days, the blockchain industry was a world for geeks. It really made sense at first: I think it was a conjunction of two main factors. First, technical profiles were already deeply involved in promoting the values (autonomy, privacy, trustless cooperation) that blockchains can deliver. Moreover, at the humble beginnings, the roadblocks were technical ones involving “hard science” fields: mathematics, cryptography, game theory, etc.
@@ -71,14 +70,9 @@ Blockchains are more than just cool technology. **They are protocols to implemen
 
 Blockchain is the world of tomorrow, let’s make sure it lives by its standards: **the people of tomorrow are diverse and inclusive, so why can’t we be?**
 
-Do you want to give involved in blockchains while not having a technical background? [Feel free to reach out](https://twitter.com/bberdah), I’ll do everything I can to help you find your spot because you are a NECESSARY addition. Don’t leave the design of the base protocols of tomorrow to the nerds — they’ll do an awful job at it solely by themselves.
+Do you want to give involved in blockchains while not having a technical background? [Feel free to reach out](https://twitter.com/TokenBrice), I’ll do everything I can to help you find your spot because you are a NECESSARY addition. Don’t leave the design of the base protocols of tomorrow to the nerds — they’ll do an awful job at it solely by themselves.
 
 _⚠️ My opinions are solely my own — I’m expressing myself outside any professional quality or relationship. And yes, I mostly fit the blockchain mono-profile of a 15–35yo privileged white dude, except for my education not being science-focused, which is yet another proof of my whole point: we need diversity._
-
-![You can clap up to 50 times if you found any value in this writing.](img/1__4nvwlCnZkfNy1bo70C8m3A.gif)
-You can clap up to 50 times if you found any value in this writing.
-
-If this article interested you, feel free to follow me on [Twitter](http://twitter.com/bberdah) or [Medium](https://medium.com/@BBerdah) for more content like this. **Don’t forget to clap it** **to help it spread:** you can keep pressing  👏up to 50 claps.
 
 #### References/Further Reading
 
